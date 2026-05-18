@@ -1,37 +1,6 @@
 // Nome: Pedro Henrique Gripp Dos Santos Castro
 // Matrícula: 123222027
 
-/*
- * ============================================================
- *  VARIÁVEIS, TIPOS E LÓGICA DO PROGRAMA
- * ============================================================
- *
- *  VARIÁVEIS:
- *  - sc                (Scanner)  -> leitura dos dados do teclado
- *  - i                 (int)      -> contador do loop (1 a 10)
- *  - peso              (double)   -> peso do pacote em kg
- *  - regiao            (int)      -> código da região (1, 2 ou 3)
- *  - tarifaPorKg       (double)   -> tarifa definida com base na região
- *  - fretePacote       (double)   -> frete calculado para o pacote atual
- *  - totalArrecadado   (double)   -> soma do frete de todos os pacotes
- *
- *  LÓGICA:
- *  1. Inicializa totalArrecadado = 0
- *  2. Loop de 10 iterações (for i = 1 até 10):
- *       a. Lê o peso do pacote
- *       b. Lê o código da região de destino
- *       c. Define tarifaPorKg:
- *            - Região 1 (Norte)   -> R$ 15,00/kg
- *            - Região 2 (Sul)     -> R$ 10,00/kg
- *            - Região 3 (Demais)  -> R$ 12,00/kg
- *       d. Calcula fretePacote = peso * tarifaPorKg
- *       e. Se peso > 30 kg -> aplica adicional de 20%:
- *            fretePacote = fretePacote * 1.20
- *       f. Soma fretePacote ao totalArrecadado
- *  3. Exibe o valor total arrecadado
- * ============================================================
- */
-
 import java.util.Scanner;
 
 public class TriagemPacotes {
